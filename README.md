@@ -1,6 +1,6 @@
 # Aeromite
 
-A lightweight, single-page company website for GitHub Pages. It uses semantic HTML, CSS, and a tiny optional JavaScript enhancement; it has no package manager, dependencies, or build step.
+A responsive, blue-and-white Aeromite company website for GitHub Pages. It uses semantic HTML, CSS, and a tiny optional JavaScript enhancement; it has no package manager, dependencies, or build step.
 
 ## Architecture
 
@@ -10,10 +10,23 @@ Browser
         ├── index.html             Page content and metadata
         ├── assets/css/styles.css  Layout, responsive styling, and visual design
         ├── assets/js/main.js      Optional current-year footer enhancement
-        └── assets/images/         Favicon and approved site images
+        └── assets/images/         Blue-and-white favicon and approved site images
 ```
 
-The browser loads static files directly. There is no server-side code, database, form processing, or build pipeline. The Contact section links to email and social profiles. The Google Fonts import is optional; the page falls back to system sans-serif fonts if the font service is unavailable.
+The browser loads static files directly. There is no server-side code, database, form processing, or build pipeline. The Contact section provides an email link and a lazy-loaded Google Maps embed. The map is a third-party service and may set its own cookies or collect request data when loaded.
+
+## Company capabilities on the page
+
+The company objectives are grouped into readable sections rather than reproduced as one long list:
+
+- Research and external materials testing, materials characterisation, experiments, analysis, and prototypes.
+- Aerospace, mechanical, materials, systems, and computational engineering consultancy.
+- Physical and digital learning centres, academic guidance, technical training, and project assistance.
+- Specialist engineering disciplines and tools, including FEA, CFD, CAD, CAE, Abaqus, ANSYS, SOLIDWORKS, CATIA, and MATLAB.
+- AI, machine learning, analytics, IT, software, web development, automation, and digital technologies.
+- Research collaboration, knowledge resources, publications, courses, events, internships, and industry-oriented programmes.
+
+The site avoids claiming specific test methods, accreditation, or certifications that were not supplied.
 
 ## File structure
 
@@ -51,18 +64,17 @@ This repository is named `Aeromite.github.io`, so its default URL should be `htt
 
 ## Human-provided content and assets
 
-Replace the marked placeholders in `index.html` and the starter visual identity in `assets/css/styles.css` only with approved information. Before launch, gather:
+Before launch, confirm:
 
 - Approved logo or wordmark, brand colors, and typography guidelines.
-- A concise, factual company description and intended audience.
-- Accurate product/service names, descriptions, and claims approved for publication.
-- Preferred primary call to action and final navigation/section wording.
-- Public contact email and approved social profile URLs.
+- The exact materials-testing methods, scope, equipment, and any accreditation or certification that may be accurately stated.
+- Whether a full street address should be published; the supplied contact location is Noida, India, and the map pin should be checked.
+- Any additional public social profile URLs or a preferred primary call to action.
 - Photography or illustrations, including confirmation of rights to publish them.
 - Decision on the default `aeromite.github.io` URL or an approved custom domain.
 - Any required legal, privacy, accessibility, or other policy content relevant to the business.
 
-The current email address, LinkedIn URL, descriptions, and offering names are placeholders. Replace them before publication. Remove unused offering cards and update the page title and description metadata to match approved copy.
+The contact email is `info@aeromite.com`; the displayed location is Noida, India. The company description and objectives are based on the information supplied for this site. Review wording for legal and operational accuracy before publication.
 
 ## Local preview
 
