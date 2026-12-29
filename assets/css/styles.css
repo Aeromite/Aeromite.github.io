@@ -223,7 +223,7 @@ h2 span {
 
 .hero-art {
   position: relative;
-  width: min(100%, 430px);
+  width: min(100%, 350px);
   aspect-ratio: 1;
   justify-self: end;
 }
@@ -270,7 +270,7 @@ h2 span {
   position: absolute;
   top: 50%;
   left: 50%;
-  width: 54%;
+  width: 40%;
   aspect-ratio: 1;
   transform: translate(-50%, -50%);
 }
@@ -299,32 +299,32 @@ h2 span {
   position: absolute;
   top: 50%;
   left: 50%;
-  width: 17px;
-  height: 17px;
-  border: 4px solid #a9c9f0;
+  width: 12px;
+  height: 12px;
+  border: 3px solid #bfd7f2;
   border-radius: 50%;
   background: #fff;
-  box-shadow: 0 0 0 5px #e8f2ff;
+  box-shadow: 0 0 0 3px #e8f2ff;
   transform: translate(-50%, -50%);
 }
 
 .atom-node {
   position: absolute;
   display: grid;
-  width: 42px;
-  height: 42px;
+  width: 32px;
+  height: 32px;
   place-items: center;
   border: 1px solid #c4daf5;
   border-radius: 50%;
   background: #edf5ff;
   box-shadow: 0 3px 14px #9bb9dd35;
-  color: #4384cc;
+  color: #8ab3df;
 }
 
 .atom-node svg {
   display: block;
-  width: 26px;
-  height: 26px;
+  width: 20px;
+  height: 20px;
 }
 
 .node-top {
@@ -432,7 +432,7 @@ h2 span {
   border: 1px solid var(--line);
   border-radius: 8px;
   background: var(--pale-blue);
-  color: var(--accent);
+  color: #8ab3df;
 }
 
 .founding-vision {
@@ -645,7 +645,7 @@ h2 span {
   }
 
   .hero-art {
-    width: min(82%, 350px);
+    width: min(76%, 290px);
     justify-self: center;
     margin-block: 10px 20px;
   }
