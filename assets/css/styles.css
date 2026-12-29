@@ -275,80 +275,88 @@ h2 span {
   transform: translate(-50%, -50%);
 }
 
-.atom-axis {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  display: block;
-  border-radius: 50%;
-  background: #bdd7f5;
-  transform: translate(-50%, -50%);
-}
-
-.axis-horizontal {
-  width: 100%;
-  height: 2px;
-}
-
-.axis-vertical {
-  width: 2px;
-  height: 100%;
-}
-
-.atom-center {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 12px;
-  height: 12px;
-  border: 3px solid #bfd7f2;
-  border-radius: 50%;
-  background: #fff;
-  box-shadow: 0 0 0 3px #e8f2ff;
-  transform: translate(-50%, -50%);
-}
-
-.atom-node {
+.nucleon {
   position: absolute;
   display: grid;
-  width: 32px;
-  height: 32px;
+  width: 36%;
+  aspect-ratio: 1;
   place-items: center;
-  border: 1px solid #c4daf5;
   border-radius: 50%;
-  background: #edf5ff;
-  box-shadow: 0 3px 14px #9bb9dd35;
-  color: #8ab3df;
+  box-shadow: inset 0 0 0 1px #ffffffb8, 0 2px 8px #8eafd238;
 }
 
-.atom-node svg {
+.nucleon svg {
   display: block;
-  width: 20px;
-  height: 20px;
+  width: 68%;
+  height: 68%;
 }
 
-.node-top {
-  top: 0;
-  left: 50%;
-  transform: translateX(-50%);
+.proton {
+  background: #a9c9ed;
+  color: #83aee0;
 }
 
-.node-right {
-  top: 50%;
-  right: 0;
-  transform: translateY(-50%);
+.proton svg path:first-child {
+  fill: #83aee0;
 }
 
-.node-bottom {
-  bottom: 0;
-  left: 50%;
-  transform: translateX(-50%);
+.neutron {
+  background: #e3effd;
+  color: #a6c5e9;
 }
 
-.node-left {
-  top: 50%;
-  left: 0;
-  transform: translateY(-50%);
+.neutron svg path:first-child {
+  fill: #a6c5e9;
+}
+
+.proton-one {
+  position: absolute;
+  top: 18%;
+  left: 18%;
+}
+
+.neutron-one {
+  position: absolute;
+  top: 18%;
+  right: 18%;
+}
+
+.neutron-two {
+  position: absolute;
+  bottom: 18%;
+  left: 18%;
+}
+
+.proton-two {
+  position: absolute;
+  right: 18%;
+  bottom: 18%;
+}
+
+.electron {
+  position: absolute;
+  z-index: 1;
+  width: 8px;
+  height: 8px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: #8ab3df;
+  box-shadow: 0 0 0 2px #c5dcf5;
+}
+
+.electron-one {
+  top: 25%;
+  left: 21%;
+}
+
+.electron-two {
+  top: 53%;
+  right: 8%;
+}
+
+.electron-three {
+  bottom: 18%;
+  left: 43%;
 }
 
 .art-label {
@@ -402,6 +410,7 @@ h2 span {
 .intro-grid {
   display: grid;
   grid-template-columns: 0.7fr 1.3fr;
+  align-items: center;
   gap: 50px;
 }
 
@@ -411,7 +420,7 @@ h2 span {
   font-size: clamp(2.4rem, 5vw, 4rem);
 }
 
-.intro-grid > div > p {
+.intro-grid > div > p:not(.eyebrow) {
   max-width: 650px;
   margin-bottom: 24px;
   color: var(--muted);
@@ -435,28 +444,17 @@ h2 span {
   color: #8ab3df;
 }
 
-.founding-vision {
-  margin: 0 0 18px;
-  color: var(--muted);
-  font-size: 0.78rem !important;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+.about-aside .eyebrow {
+  margin-bottom: 20px;
 }
 
-.founding-vision span {
-  display: block;
-  margin-top: 6px;
-  color: var(--ink);
-  font-family: var(--font-display);
-  font-size: 1rem;
-  letter-spacing: 0.01em;
-  text-transform: none;
+.founding-label {
+  margin-bottom: 14px;
 }
 
 .vision-pillars {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 10px;
   margin: 24px 0;
 }
