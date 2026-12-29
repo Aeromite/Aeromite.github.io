@@ -270,7 +270,7 @@ h2 span {
   position: absolute;
   top: 50%;
   left: 50%;
-  width: 40%;
+  width: 48%;
   aspect-ratio: 1;
   transform: translate(-50%, -50%);
 }
@@ -278,7 +278,7 @@ h2 span {
 .nucleon {
   position: absolute;
   display: grid;
-  width: 36%;
+  width: 27%;
   aspect-ratio: 1;
   place-items: center;
   border-radius: 50%;
@@ -287,50 +287,50 @@ h2 span {
 
 .nucleon svg {
   display: block;
-  width: 68%;
-  height: 68%;
+  width: 48%;
+  height: 48%;
 }
 
 .proton {
-  background: #a9c9ed;
-  color: #83aee0;
+  background: #d7e8fb;
+  color: #8ab3df;
 }
 
 .proton svg path:first-child {
-  fill: #83aee0;
+  fill: #8ab3df;
 }
 
 .neutron {
-  background: #e3effd;
-  color: #a6c5e9;
+  background: #f0f6ff;
+  color: #b1cbea;
 }
 
 .neutron svg path:first-child {
-  fill: #a6c5e9;
+  fill: #b1cbea;
 }
 
 .proton-one {
   position: absolute;
-  top: 18%;
-  left: 18%;
+  top: 24%;
+  left: 24%;
 }
 
 .neutron-one {
   position: absolute;
-  top: 18%;
-  right: 18%;
+  top: 24%;
+  right: 24%;
 }
 
 .neutron-two {
   position: absolute;
-  bottom: 18%;
-  left: 18%;
+  bottom: 24%;
+  left: 24%;
 }
 
 .proton-two {
   position: absolute;
-  right: 18%;
-  bottom: 18%;
+  right: 24%;
+  bottom: 24%;
 }
 
 .electron {
@@ -455,8 +455,11 @@ h2 span {
 .vision-pillars {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(100px, auto));
   gap: 10px;
   margin: 24px 0;
+  width: 100%;
+  max-width: 430px;
 }
 
 .vision-pillar {
