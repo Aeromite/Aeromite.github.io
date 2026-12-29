@@ -77,21 +77,49 @@ a:focus-visible {
 }
 
 .brand {
-  gap: 10px;
+  position: relative;
+  min-height: 58px;
+  gap: 12px;
+  padding-right: 4px;
   font-family: var(--font-display);
-  font-size: 1.1rem;
+  font-size: 1.25rem;
   font-weight: 800;
+  letter-spacing: 0.1em;
   text-decoration: none;
 }
 
 .brand-mark {
   display: grid;
-  width: 31px;
-  height: 31px;
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
   place-items: center;
-  border-radius: 50%;
+  border: 1px solid #b9d1ef;
+  border-radius: 12px;
   background: var(--accent);
-  font-size: 0.9rem;
+  color: #fff;
+}
+
+.brand-mark svg {
+  display: block;
+  width: 36px;
+  height: 36px;
+}
+
+.brand-name {
+  line-height: 1.1;
+}
+
+.brand-fields {
+  position: absolute;
+  bottom: -3px;
+  left: 60px;
+  color: var(--muted);
+  font-family: var(--font-body);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.015em;
+  white-space: nowrap;
 }
 
 .site-header nav {
@@ -248,11 +276,17 @@ h2 span {
 }
 
 .art-core span {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  place-items: center;
   color: #0a326d;
-  font-family: var(--font-display);
-  font-size: clamp(4rem, 11vw, 7rem);
-  font-weight: 800;
-  letter-spacing: -0.1em;
+}
+
+.aerospace-a svg {
+  display: block;
+  width: 72%;
+  height: 72%;
 }
 
 .art-label {
@@ -537,6 +571,15 @@ h2 span {
     justify-content: space-between;
     flex-wrap: wrap;
     row-gap: 10px;
+  }
+
+  .brand {
+    min-height: 58px;
+    font-size: 1.15rem;
+  }
+
+  .brand-fields {
+    font-size: 0.58rem;
   }
 
   .hero {
